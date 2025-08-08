@@ -11,7 +11,7 @@ const CommonLayout = ({ children }: IProps) => {
   return (
     <div className=" min-h-screen flex flex-col">
       <Navbar />
-      <div className="grow-1">{children}</div>
+      <div className="flex-grow">{children}</div>
       <Footer />
     </div>
   );
